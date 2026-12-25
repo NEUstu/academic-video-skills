@@ -1,0 +1,4 @@
+interface:
+  display_name: "学术可视化与科研讲解视频"
+  short_description: "从论文、模型代码与实验表生成可核查的公式动画、三维演示和讲解视频"
+  default_prompt: "请用 $academic-video 从论文、模型代码和结果表生成一支带公式推导与实验对照的科研视频，标明每个结论的来源。"

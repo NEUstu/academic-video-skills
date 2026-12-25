@@ -1,0 +1,59 @@
+{
+  "title": "站点客流预测 · 模拟案例",
+  "theme": "showcase",
+  "scenes": [
+    {
+      "eyebrow": "01 / QUESTION",
+      "title": "下一班车够坐吗",
+      "caption": "下一刻钟会有多少人进站？",
+      "duration": 5,
+      "kind": "network"
+    },
+    {
+      "eyebrow": "02 / SIMULATION",
+      "title": "四个时段的客流",
+      "caption": "每段十五分钟，第三段达到一百六十人。",
+      "duration": 6,
+      "kind": "bars",
+      "unit": "模拟进站人数（人）",
+      "values": [100, 140, 160, 120],
+      "labels": ["时段一", "时段二", "时段三", "时段四"]
+    },
+    {
+      "eyebrow": "03 / BASELINE",
+      "title": "先定一条基线",
+      "caption": "用上一段的人数，直接预测下一段。",
+      "duration": 5,
+      "kind": "steps",
+      "labels": ["上段观测", "本段预测", "核对误差"]
+    },
+    {
+      "eyebrow": "04 / MAE",
+      "title": "平均少错十人",
+      "caption": "四段模拟中，方案的平均绝对误差更小。",
+      "duration": 6,
+      "kind": "bars",
+      "unit": "平均绝对误差（人），越低越好",
+      "values": [25, 15],
+      "labels": ["沿用上段", "模拟方案"]
+    },
+    {
+      "eyebrow": "05 / PEAK",
+      "title": "偏偏漏掉了高峰",
+      "caption": "超过一百五十人要加车，两种预测都没报。",
+      "duration": 6,
+      "kind": "bars",
+      "unit": "第三段模拟客流（人）",
+      "values": [160, 140, 140],
+      "labels": ["观测", "沿用上段", "模拟方案"]
+    },
+    {
+      "eyebrow": "06 / NEXT TEST",
+      "title": "高峰时靠得住吗",
+      "caption": "下一步，用真实记录检验高峰漏报率。",
+      "duration": 5,
+      "kind": "steps",
+      "labels": ["真实记录", "标记高峰", "核算漏报"]
+    }
+  ]
+}

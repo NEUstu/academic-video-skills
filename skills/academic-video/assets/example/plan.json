@@ -1,0 +1,19 @@
+{
+  "title": "预测误差   /   模拟教学案例",
+  "theme": "academic",
+  "scenes": [
+    {"title":"哪个方法更接近观测值？","eyebrow":"01    DESIGN","duration":4,
+     "kind":"steps","labels":["同一组观测","两种预测","逐一比较"],
+     "caption":"两种方法都预测了同样的四次行程。","refs":["P1:s1","P1:s2"]},
+    {"title":"早到和迟到不能抵消","eyebrow":"02    METHOD","duration":5,
+     "kind":"steps","labels":["预测减观测","取绝对值","求平均"],
+     "caption":"每次相差几分钟？把差的绝对值平均。","refs":["C1:L4-L7"]},
+    {"title":"在这四次行程中","eyebrow":"03    RESULT","duration":5,
+     "kind":"bars","unit":"平均绝对误差（分钟）","highlight":1,
+     "bind":{"id":"D1","value":"平均绝对误差","label":"方法"},
+     "caption":"参照方法为 {first} 分钟，候选方法为 {last} 分钟。","refs":["P1:s2"]},
+    {"title":"下次也会更准吗？","eyebrow":"04    LIMIT","duration":4,
+     "kind":"steps","labels":["四次模拟","独立样本","再次检验"],
+     "caption":"四次模拟不足以回答这个问题。","refs":["P1:s2"]}
+  ]
+}

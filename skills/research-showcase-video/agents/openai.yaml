@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Video Skills · 科研成果展示"
+  short_description: "用一项可核验的贡献和一段对照演示，制作答辩、路演或视频摘要"
+  default_prompt: "请用 $research-showcase-video 根据项目书和测试表制作四十五秒答辩开场，保留比较基线和局限。"

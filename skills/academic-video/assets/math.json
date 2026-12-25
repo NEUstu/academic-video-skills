@@ -1,0 +1,8 @@
+{
+  "steps": [
+    ["C", "=", "\\frac{X^{\\mathsf T}X}{n-1}"],
+    ["\\operatorname{Var}(Xw)", "=", "w^{\\mathsf T} C w"],
+    ["w_1", "\\in", "\\underset{\\|w\\|_2=1}{\\operatorname{argmax}}\\,w^{\\mathsf T} C w"],
+    ["z_1", "=", "X", "w_1"]
+  ]
+}

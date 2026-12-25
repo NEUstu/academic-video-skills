@@ -1,0 +1,54 @@
+{
+  "title": "落点里的圆周率",
+  "theme": "tech",
+  "scenes": [
+    {
+      "eyebrow": "01 / MONTE CARLO",
+      "title": "落点里的圆周率",
+      "caption": "在方纸上随机撒点，能估算圆周率吗？",
+      "labels": ["π"],
+      "duration": 5,
+      "kind": "orbit"
+    },
+    {
+      "eyebrow": "02 / SHAPE",
+      "title": "先画四分之一圆",
+      "caption": "以正方形一角为圆心，边长为半径。",
+      "duration": 5,
+      "kind": "steps",
+      "labels": ["正方形", "取一角", "画圆弧"]
+    },
+    {
+      "eyebrow": "03 / AREA",
+      "title": "把面积换成概率",
+      "caption": "独立均匀撒点，落在圆内的概率为 π/4。",
+      "duration": 6,
+      "kind": "steps",
+      "labels": ["命中数", "除以总数", "再乘四"]
+    },
+    {
+      "eyebrow": "04 / SEED 42",
+      "title": "模拟撒点",
+      "caption": "记录每个点是否落在圆内。",
+      "duration": 8,
+      "kind": "steps",
+      "labels": ["256 点", "1024 点", "4096 点"]
+    },
+    {
+      "eyebrow": "05 / N = 4096",
+      "title": "三次观察，三个估计",
+      "caption": "模拟命中 3221 次，估计值约为 3.1455。",
+      "duration": 6,
+      "kind": "steps",
+      "labels": ["3.1406", "3.1211", "3.1455"]
+    },
+    {
+      "eyebrow": "06 / UNCERTAINTY",
+      "title": "答案会波动",
+      "caption": "增加样本通常更稳，但误差也会暂时变大。",
+      "labels": ["随机波动"],
+      "duration": 5,
+      "kind": "orbit"
+    }
+  ]
+}

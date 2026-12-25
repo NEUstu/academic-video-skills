@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Video Skills · 人文纪录片"
+  short_description: "用生活情境、贯穿物件和克制的字幕，讲清一个值得回味的人文问题"
+  default_prompt: "请用 $humanities-video 以一张不能退的电影票为线索，做一支解释沉没成本的无口播短片。"

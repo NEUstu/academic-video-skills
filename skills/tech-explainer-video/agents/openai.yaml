@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Video Skills · 科技科普"
+  short_description: "把技术原理拆成可观察的步骤，用动画和可复现模拟向大众讲解"
+  default_prompt: "请用 $tech-explainer-video 用蒙特卡洛撒点实验做一支课堂动画，展示圆周率估计值如何波动。"

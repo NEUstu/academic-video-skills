@@ -1,0 +1,54 @@
+{
+  "title": "一张不能退的票",
+  "theme": "paper",
+  "scenes": [
+    {
+      "eyebrow": "01 / FICTION",
+      "title": "一张不能退的票",
+      "caption": "电影才过半，你已经想回家了。",
+      "labels": ["电影过半"],
+      "duration": 5,
+      "kind": "orbit"
+    },
+    {
+      "eyebrow": "02 / PAUSE",
+      "title": "舍不得",
+      "caption": "都花了钱，现在走，多可惜。",
+      "duration": 4,
+      "kind": "steps",
+      "labels": ["起身", "看票", "坐下"]
+    },
+    {
+      "eyebrow": "03 / CHOICE",
+      "title": "如果再坐一小时",
+      "caption": "票钱就能回来吗？",
+      "labels": ["一小时"],
+      "duration": 4,
+      "kind": "orbit"
+    },
+    {
+      "eyebrow": "04 / SUNK COST",
+      "title": "沉没成本",
+      "caption": "已经付出、无法收回的部分，叫沉没成本。",
+      "duration": 6,
+      "kind": "steps",
+      "labels": ["付了票钱", "不能退款"]
+    },
+    {
+      "eyebrow": "05 / TOMORROW",
+      "title": "还有什么值得等",
+      "caption": "如果你期待结局，当然可以留下。",
+      "labels": ["想看结局"],
+      "duration": 5,
+      "kind": "orbit"
+    },
+    {
+      "eyebrow": "06 / TIME",
+      "title": "现在，轮到你选",
+      "caption": "舍不得的，也可以是接下来的一小时。",
+      "labels": ["自己的时间"],
+      "duration": 5,
+      "kind": "orbit"
+    }
+  ]
+}
